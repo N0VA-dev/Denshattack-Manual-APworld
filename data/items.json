@@ -740,6 +740,13 @@
         "Stickers"
       ],
       "filler": true
+    },
+    {
+      "name": "Combo Break Trap",
+      "category":[
+        "Traps"
+      ],
+      "filler": true
     }
   ]
 }
