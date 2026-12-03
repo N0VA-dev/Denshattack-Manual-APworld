@@ -3,14 +3,14 @@
   "Kyushu Pre-RailGrind": {
     "starting": true,
     "connects_to": [
-      "Kyushu Post-RailGrind",
-      "Kumamoto Castle"
+      "Kyushu Post-RailGrind"
     ],
     "requires": ""
   },
   "Kyushu Post-RailGrind": {
     "connects_to": [
-      "Kyushu Post-Manuals"
+      "Kyushu Post-Manuals",
+      "Kumamoto Castle"
     ],
     "requires": "|Rail Grind|"
   },
