@@ -747,6 +747,14 @@
         "Traps"
       ],
       "trap": true
+    },
+    {
+      "count": 5,
+      "name": "Color Scheme",
+      "category":[
+        "Color Schemes"
+      ],
+      "filler": true
     }
   ]
 }
