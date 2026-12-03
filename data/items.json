@@ -746,7 +746,7 @@
       "category":[
         "Traps"
       ],
-      "filler": true
+      "trap": true
     }
   ]
 }
