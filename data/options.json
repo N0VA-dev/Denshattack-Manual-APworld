@@ -22,7 +22,146 @@
         }
     },
     "user": {
-        
+        "randomize_movement":{
+            "description": [
+                "Randomize all movement abilities in the game.",
+                "You will be unable to grind on rails before recieving the Rail Grind item, etc."
+            ],
+            "type": "Toggle",
+            "default": true            
+        },
+        "level_clear_checks":{
+            "description": [
+                "Enable Checks for clearing each level (around 67 checks)."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+        "score_medal_checks":{
+            "description": [
+                "Enable Checks for achieving various high score medals."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+        "time_medal_checks":{
+            "description": [
+                "Enable Checks for achieving various best time medals."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+        "include_bronze_medals":{
+            "description": [
+                "Enable checks for Bronze medals.",
+                "Adds roughly 64 Score and 58 Time medals."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+        "include_silver_medals":{
+            "description": [
+                "Enable checks for Silver medals.",
+                "Adds roughly 64 Score and 58 Time medals."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+        "include_gold_medals":{
+            "description": [
+                "Enable checks for Silver medals.",
+                "Adds roughly 64 Score and 58 Time medals."
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+        "daresanity":{
+            "description": [
+                "Enable checks for completing dares.",
+                "Adds roughly 325 checks without any exclusions."
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+        "exclude_all_deathless_dares":{
+            "description": [
+                "Removes the dares which require clearing levels deathless. Includes boss levels.",
+                "Recommended if death link is enabled."
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+        "exclude_only_boss_deathless_dares":{
+            "description": [
+                "Removes the dares which require clearing boss levels deathless, but leaves regular levels enabled.",
+                "Recommended if death link is enabled."
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+        "exclude_collect_x_object_dares":{
+            "description": [
+                "Removes the dares which require collecting certain minor collectables."
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+        "exclude_get_first_place_dares":{
+            "description": [
+                "Removes the dares which require achieving first place in race levels.",
+                "Recommended if death link is enabled."
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+        "spray_can_pickup_checks":{
+            "description": [
+                "Enable checks for collecting Spray Cans.",
+                "Adds 132 checks."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+        "gear_pickup_checks":{
+            "description": [
+                "Enable checks for collecting Gears.",
+                "Adds 110 checks."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+        "film_roll_pickup_checks":{
+            "description": [
+                "Enable checks for collecting Film Rolls.",
+                "Adds 65 checks."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+        "sticker_shop_checks":{
+            "description": [
+                "Enable checks for purchasing stickers.",
+                "Adds 40 checks."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+        "train_shop_checks":{
+            "description": [
+                "Enable checks for purchasing trains.",
+                "Adds 30 checks."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+        "complete_fanzine_checks":{
+            "description": [
+                "Enable checks for completing Fanzines.",
+                "Adds 8 checks."
+            ],
+            "type": "Toggle",
+            "default": true
+        }
     }
 
 }
