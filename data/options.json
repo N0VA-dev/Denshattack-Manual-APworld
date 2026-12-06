@@ -27,6 +27,7 @@
                 "Randomize all movement abilities in the game.",
                 "You will be unable to grind on rails before recieving the Rail Grind item, etc."
             ],
+            "display_name": "Randomize Movement",
             "type": "Toggle",
             "default": true            
         },
@@ -34,6 +35,7 @@
             "description": [
                 "Enable Checks for clearing each level (around 67 checks)."
             ],
+            "display_name": "Level Clear Checks",
             "type": "Toggle",
             "default": true
         },
@@ -41,6 +43,7 @@
             "description": [
                 "Enable Checks for achieving various high score medals."
             ],
+            "display_name": "Score Medal Checks",
             "type": "Toggle",
             "default": true
         },
@@ -48,6 +51,7 @@
             "description": [
                 "Enable Checks for achieving various best time medals."
             ],
+            "display_name": "Time Medal Checks",
             "type": "Toggle",
             "default": true
         },
@@ -56,6 +60,7 @@
                 "Enable checks for Bronze medals.",
                 "Adds roughly 64 Score and 58 Time medals."
             ],
+            "display_name": "Bronze Medals",
             "type": "Toggle",
             "default": true
         },
@@ -64,14 +69,16 @@
                 "Enable checks for Silver medals.",
                 "Adds roughly 64 Score and 58 Time medals."
             ],
+            "display_name": "Silver Medals",
             "type": "Toggle",
             "default": true
         },
         "include_gold_medals":{
             "description": [
-                "Enable checks for Silver medals.",
+                "Enable checks for Gold medals.",
                 "Adds roughly 64 Score and 58 Time medals."
             ],
+            "display_name": "Gold Medals",
             "type": "Toggle",
             "default": false
         },
@@ -80,6 +87,7 @@
                 "Enable checks for completing dares.",
                 "Adds roughly 325 checks without any exclusions."
             ],
+            "display_name": "Daresanity",
             "type": "Toggle",
             "default": false
         },
@@ -88,6 +96,7 @@
                 "Removes the dares which require clearing levels deathless. Includes boss levels.",
                 "Recommended if death link is enabled."
             ],
+            "display_name": "Exclude No Crash Dares",
             "type": "Toggle",
             "default": false
         },
@@ -96,6 +105,7 @@
                 "Removes the dares which require clearing boss levels deathless, but leaves regular levels enabled.",
                 "Recommended if death link is enabled."
             ],
+            "display_name": "Exclude No Crash Boss Defeat Dares",
             "type": "Toggle",
             "default": false
         },
@@ -103,6 +113,7 @@
             "description": [
                 "Removes the dares which require collecting certain minor collectables."
             ],
+            "display_name": "Exclude Collect Item Dares",
             "type": "Toggle",
             "default": false
         },
@@ -111,6 +122,7 @@
                 "Removes the dares which require achieving first place in race levels.",
                 "Recommended if death link is enabled."
             ],
+            "display_name": "Exclude First Place Dares",
             "type": "Toggle",
             "default": false
         },
@@ -119,6 +131,7 @@
                 "Enable checks for collecting Spray Cans.",
                 "Adds 132 checks."
             ],
+            "display_name": "Spray Can Checks",
             "type": "Toggle",
             "default": true
         },
@@ -127,6 +140,7 @@
                 "Enable checks for collecting Gears.",
                 "Adds 110 checks."
             ],
+            "display_name": "Gear Checks",
             "type": "Toggle",
             "default": true
         },
@@ -135,6 +149,7 @@
                 "Enable checks for collecting Film Rolls.",
                 "Adds 65 checks."
             ],
+            "display_name": "Film Roll Checks",
             "type": "Toggle",
             "default": true
         },
@@ -143,6 +158,7 @@
                 "Enable checks for purchasing stickers.",
                 "Adds 40 checks."
             ],
+            "display_name": "Shop Checks (Stickers)",
             "type": "Toggle",
             "default": true
         },
@@ -151,6 +167,7 @@
                 "Enable checks for purchasing trains.",
                 "Adds 30 checks."
             ],
+            "display_name": "Shop Checks (Trains)",
             "type": "Toggle",
             "default": true
         },
@@ -159,6 +176,7 @@
                 "Enable checks for completing Fanzines.",
                 "Adds 8 checks."
             ],
+            "display_name": "Fanzine Checks",
             "type": "Toggle",
             "default": true
         }
