@@ -22,59 +22,162 @@
         }
     },
     "user": {
-        "_commented_out_option":{
+        "randomize_movement":{
+            "description": [
+                "Randomize all movement abilities in the game.",
+                "You will be unable to grind on rails before recieving the Rail Grind item, etc."
+            ],
+            "display_name": "Randomize Movement",
+            "type": "Toggle",
+            "default": true            
+        },
+        "level_clear_checks":{
+            "description": [
+                "Enable Checks for clearing each level (around 67 checks)."
+            ],
+            "display_name": "Level Clear Checks",
             "type": "Toggle",
             "default": true
         },
-        "Example_Toggle":{
+        "score_medal_checks":{
             "description": [
-                "This is a Toggle",
-                "A simple boolean, aka True or False set the initial value with \"default\""
+                "Enable Checks for achieving various high score medals."
             ],
+            "display_name": "Score Medal Checks",
             "type": "Toggle",
-            "default": false,
-            "group": "Example Options"
+            "default": true
         },
-        "Example_Choice":{
-            "type": "Choice",
+        "time_medal_checks":{
             "description": [
-                "This is a Choice",
-                "Let the user pick from a list of values",
-                "allow_custom_value let a player define their own text value",
-                "Currently the only use for Choice in Manual outside of hooks is the goal"
+                "Enable Checks for achieving various best time medals."
             ],
-            "values": {
-                "start":0,
-                "test":1
-             },
-            "default": 0,
-            "allow_custom_value": false,
-            "group": "Example Options"
-        },
-        "Example_Range":{
-            "type": "Range",
-            "description": [
-                "This is a Range",
-                "Allow the player to specify a value between 'start' and 'end'",
-                "if you include a \"values\" you can define the label for certain values",
-                "Currently the only use for Range in Manual outside of hooks is 'filler_trap'"
-            ],
-            "range_start": 0,
-            "default": 1,
-            "range_end": 5,
-            "values": {"example": 2},
-            "group": "Example Options"
-        },
-
-        "DLC_enabled":{
-            "display_name": "DLC Enabled",
-            "description": "Is the Dlc enabled?",
+            "display_name": "Time Medal Checks",
             "type": "Toggle",
-            "visibility": [
-                "simple_ui",
-                "complex_ui",
-                "template"
+            "default": true
+        },
+        "include_bronze_medals":{
+            "description": [
+                "Enable checks for Bronze medals.",
+                "Adds roughly 64 Score and 58 Time medals."
             ],
+            "display_name": "Bronze Medals",
+            "type": "Toggle",
+            "default": true
+        },
+        "include_silver_medals":{
+            "description": [
+                "Enable checks for Silver medals.",
+                "Adds roughly 64 Score and 58 Time medals."
+            ],
+            "display_name": "Silver Medals",
+            "type": "Toggle",
+            "default": true
+        },
+        "include_gold_medals":{
+            "description": [
+                "Enable checks for Gold medals.",
+                "Adds roughly 64 Score and 58 Time medals."
+            ],
+            "display_name": "Gold Medals",
+            "type": "Toggle",
+            "default": false
+        },
+        "daresanity":{
+            "description": [
+                "Enable checks for completing dares.",
+                "Adds roughly 325 checks without any exclusions."
+            ],
+            "display_name": "Daresanity",
+            "type": "Toggle",
+            "default": false
+        },
+        "exclude_all_deathless_dares":{
+            "description": [
+                "Removes the dares which require clearing levels deathless. Includes boss levels.",
+                "Recommended if death link is enabled."
+            ],
+            "display_name": "Exclude No Crash Dares",
+            "type": "Toggle",
+            "default": false
+        },
+        "exclude_only_boss_deathless_dares":{
+            "description": [
+                "Removes the dares which require clearing boss levels deathless, but leaves regular levels enabled.",
+                "Recommended if death link is enabled."
+            ],
+            "display_name": "Exclude No Crash Boss Defeat Dares",
+            "type": "Toggle",
+            "default": false
+        },
+        "exclude_collect_x_object_dares":{
+            "description": [
+                "Removes the dares which require collecting certain minor collectables."
+            ],
+            "display_name": "Exclude Collect Item Dares",
+            "type": "Toggle",
+            "default": false
+        },
+        "exclude_get_first_place_dares":{
+            "description": [
+                "Removes the dares which require achieving first place in race levels.",
+                "Recommended if death link is enabled."
+            ],
+            "display_name": "Exclude First Place Dares",
+            "type": "Toggle",
+            "default": false
+        },
+        "spray_can_pickup_checks":{
+            "description": [
+                "Enable checks for collecting Spray Cans.",
+                "Adds 132 checks."
+            ],
+            "display_name": "Spray Can Checks",
+            "type": "Toggle",
+            "default": true
+        },
+        "gear_pickup_checks":{
+            "description": [
+                "Enable checks for collecting Gears.",
+                "Adds 110 checks."
+            ],
+            "display_name": "Gear Checks",
+            "type": "Toggle",
+            "default": true
+        },
+        "film_roll_pickup_checks":{
+            "description": [
+                "Enable checks for collecting Film Rolls.",
+                "Adds 65 checks."
+            ],
+            "display_name": "Film Roll Checks",
+            "type": "Toggle",
+            "default": true
+        },
+        "sticker_shop_checks":{
+            "description": [
+                "Enable checks for purchasing stickers.",
+                "Adds 40 checks."
+            ],
+            "display_name": "Shop Checks (Stickers)",
+            "type": "Toggle",
+            "default": true
+        },
+        "train_shop_checks":{
+            "description": [
+                "Enable checks for purchasing trains.",
+                "Adds 30 checks."
+            ],
+            "display_name": "Shop Checks (Trains)",
+            "type": "Toggle",
+            "default": true
+        },
+        "complete_fanzine_checks":{
+            "description": [
+                "Enable checks for completing Fanzines.",
+                "Adds 8 checks."
+            ],
+            "display_name": "Fanzine Checks",
+            "type": "Toggle",
             "default": true
         }
     }
