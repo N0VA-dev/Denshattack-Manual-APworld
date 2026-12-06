@@ -749,8 +749,40 @@
       "trap": true
     },
     {
-      "count": 5,
-      "name": "Color Scheme",
+      "count": 1,
+      "name": "Color Scheme 1",
+      "category":[
+        "Color Schemes"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Color Scheme 2",
+      "category":[
+        "Color Schemes"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Color Scheme 3",
+      "category":[
+        "Color Schemes"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Color Scheme 4",
+      "category":[
+        "Color Schemes"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Color Scheme 5",
       "category":[
         "Color Schemes"
       ],
