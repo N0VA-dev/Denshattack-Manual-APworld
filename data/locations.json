@@ -10041,6 +10041,32 @@
         "FanZines"
       ],
       "requires": "|Film Roll:65|"
+    },
+    {
+      "name": "Sunshine In Seto Naikai - Survived",
+      "region": "RhythmSISN",
+      "category":[
+        "Rhythm"
+      ],
+      "requires":""
+    },
+    {
+      "name": "Sunshine In Seto Naikai - Score",
+      "region": "RhythmSISN",
+      "category":[
+        "Rhythm",
+        "RhythmScore"
+      ],
+      "requires":"|Doubledrift| AND |Progressive Trick:3|"
+    },
+    {
+      "name": "Sunshine In Seto Naikai - Notes Hit",
+      "region": "RhythmSISN",
+      "category":[
+        "Rhythm",
+        "RhythmNotes"
+      ],
+      "requires":"|Doubledrift|"
     }
   ]
 }

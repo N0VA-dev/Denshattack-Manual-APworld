@@ -3,7 +3,8 @@
   "Kyushu Pre-RailGrind": {
     "starting": true,
     "connects_to": [
-      "Kyushu Post-RailGrind"
+      "Kyushu Post-RailGrind",
+      "RhythmSISN"
     ],
     "requires": ""
   },
@@ -140,5 +141,9 @@
   "Hirosaki Castle":{
     "connects_to": [],
     "requires": "|Spray Can:116| OR |Gear:91|"
+  },
+  "RhythmSISN":{
+    "connects_to": [],
+    "requires": "|Ice Slide| AND |RailGrind| AND |Rhythm Unlock - Sunshine In Seto Naikai|"
   }
 }
