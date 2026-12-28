@@ -7,7 +7,12 @@
       "RhythmSISN",
       "RhythmITM",
       "RhythmHB",
-      "RhythmFO"
+      "RhythmFO",
+      "RhythmRWM",
+      "RhythmSFD",
+      "RhythmTaGG",
+      "RhythmUM",
+      "RhythmIS"
     ],
     "requires": ""
   },
@@ -159,6 +164,30 @@
   },
   "RhythmFO":{
     "connects_to": [],
-    "requires": "|Rhythm Unlock - Fashion Overdrive| AND |"
+    "requires": "|Rhythm Unlock - Fashion Overdrive| AND |Ice Slide|"
+  },
+  "RhythmRWM":{
+    "connects_to": [],
+    "requires": "|Rhythm Unlock - Ride With Me| AND |Ice Slide| AND |Gravity Switch|"
+  },
+  "RhythmSFD":{
+    "connects_to": [],
+    "requires": "|Rhythm Unlock - Set For Destruction| AND |Monorail| AND |RailGrind| AND |Ice Slide|"
+  },
+  "RhythmTaGG":{
+    "connects_to": [],
+    "requires": "|Rhythm Unlock - TRAIN-A-GO-GO| AND |Monorail| AND |RailGrind| AND |Ice Slide|"
+  },
+  "RhythmUM":{
+    "connects_to": [],
+    "requires": "|Rhythm Unlock - Unholy Melody| AND |Monorail| AND |Ice Slide| AND |Tunnel Slide|"
+  },
+  "RhythmIS":{
+    "connects_to": [],
+    "requires": "|Rhythm Unlock - Infinite Sky| AND |Ice Slide|"
+  },
+  "RhythmDNNN":{
+    "connects_to": [],
+    "requires": "|Rhythm Unlock - Densha ni notte ne!| AND |Monorail| AND |RailGrind| AND |Ice Slide|"
   }
 }

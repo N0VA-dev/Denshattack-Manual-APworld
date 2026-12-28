@@ -10135,11 +10135,167 @@
         "Rhythm",
         "RhythmScore"
       ],
-      "requires":"|Doubledrift| AND |Progressive Trick:3|"
+      "requires":"|Doubledrift| AND |Progressive Trick:3| AND |RailGrind|"
     },
     {
       "name": "Fashion Overdrive - Notes Hit",
       "region": "RhythmFO",
+      "category":[
+        "Rhythm",
+        "RhythmNotes"
+      ],
+      "requires":"|Doubledrift| AND |RailGrind|"
+    },
+    {
+      "name": "Ride With Me - Survived",
+      "region": "RhythmRWM",
+      "category":[
+        "Rhythm"
+      ],
+      "requires":""
+    },
+    {
+      "name": "Ride With Me - Score",
+      "region": "RhythmRWM",
+      "category":[
+        "Rhythm",
+        "RhythmScore"
+      ],
+      "requires":"|Doubledrift| AND |Progressive Trick:3|"
+    },
+    {
+      "name": "Ride With Me - Notes Hit",
+      "region": "RhythmRWM",
+      "category":[
+        "Rhythm",
+        "RhythmNotes"
+      ],
+      "requires":"|Doubledrift|"
+    },
+    {
+      "name": "Set For Destruction - Survived",
+      "region": "RhythmSFD",
+      "category":[
+        "Rhythm"
+      ],
+      "requires":""
+    },
+    {
+      "name": "Set For Destruction - Score",
+      "region": "RhythmSFD",
+      "category":[
+        "Rhythm",
+        "RhythmScore"
+      ],
+      "requires":"|Doubledrift| AND |Progressive Trick:3|"
+    },
+    {
+      "name": "Set For Destruction - Notes Hit",
+      "region": "RhythmSFD",
+      "category":[
+        "Rhythm",
+        "RhythmNotes"
+      ],
+      "requires":"|Doubledrift|"
+    },
+    {
+      "name": "TRAIN-A-GO-GO - Survived",
+      "region": "RhythmTaGG",
+      "category":[
+        "Rhythm"
+      ],
+      "requires":""
+    },
+    {
+      "name": "TRAIN-A-GO-GO - Score",
+      "region": "RhythmTaGG",
+      "category":[
+        "Rhythm",
+        "RhythmScore"
+      ],
+      "requires":"|Doubledrift| AND |Progressive Trick:3|"
+    },
+    {
+      "name": "TRAIN-A-GO-GO - Notes Hit",
+      "region": "RhythmTaGG",
+      "category":[
+        "Rhythm",
+        "RhythmNotes"
+      ],
+      "requires":"|Doubledrift|"
+    },
+    {
+      "name": "Unholy Melody - Survived",
+      "region": "RhythmUM",
+      "category":[
+        "Rhythm"
+      ],
+      "requires":""
+    },
+    {
+      "name": "Unholy Melody - Score",
+      "region": "RhythmUM",
+      "category":[
+        "Rhythm",
+        "RhythmScore"
+      ],
+      "requires":"|Doubledrift| AND |Progressive Trick:3|"
+    },
+    {
+      "name": "Unholy Melody - Notes Hit",
+      "region": "RhythmUM",
+      "category":[
+        "Rhythm",
+        "RhythmNotes"
+      ],
+      "requires":"|Doubledrift|"
+    },
+    {
+      "name": "Infinite Sky - Survived",
+      "region": "RhythmIS",
+      "category":[
+        "Rhythm"
+      ],
+      "requires":""
+    },
+    {
+      "name": "Infinite Sky - Score",
+      "region": "RhythmIS",
+      "category":[
+        "Rhythm",
+        "RhythmScore"
+      ],
+      "requires":"|Doubledrift| AND |Progressive Trick:3|"
+    },
+    {
+      "name": "Infinite Sky - Notes Hit",
+      "region": "RhythmIS",
+      "category":[
+        "Rhythm",
+        "RhythmNotes"
+      ],
+      "requires":"|Doubledrift|"
+    },
+    {
+      "name": "Densha ni notte ne! - Survived",
+      "region": "RhythmDNNN",
+      "category":[
+        "Rhythm"
+      ],
+      "requires":""
+    },
+    {
+      "name": "Densha ni notte ne! - Score",
+      "region": "RhythmDNNN",
+      "category":[
+        "Rhythm",
+        "RhythmScore"
+      ],
+      "requires":"|Doubledrift| AND |Progressive Trick:3|"
+    },
+    {
+      "name": "Densha ni notte ne! - Notes Hit",
+      "region": "RhythmDNNN",
       "category":[
         "Rhythm",
         "RhythmNotes"
