@@ -179,6 +179,33 @@
             "display_name": "Fanzine Checks",
             "type": "Toggle",
             "default": true
+        },
+        "include_rhythm_attack":{
+            "description": [
+                "Enable checks for completing Rhythm Attack levels.",
+                "Adds 10 checks."
+            ],
+            "display_name": "Enable Rhythm Attack",
+            "type": "Toggle",
+            "default": false
+        },
+        "include_rhythm_attack_score":{
+            "description": [
+                "Enable checks for completing Rhythm Attack levels and reaching the score threshold.",
+                "Adds 10 checks."
+            ],
+            "display_name": "Enable Rhythm Attack Score",
+            "type": "Toggle",
+            "default": false
+        },
+        "include_rhythm_attack_percent":{
+            "description": [
+                "Enable checks for completing Rhythm Attack levels and reaching the hit percentage threshold.",
+                "Adds 10 checks."
+            ],
+            "display_name": "Enable Rhythm Attack Hit Percentages",
+            "type": "Toggle",
+            "default": false
         }
     }
 

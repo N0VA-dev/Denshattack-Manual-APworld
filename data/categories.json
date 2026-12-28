@@ -71,5 +71,14 @@
     },
     "FanZines":{
         "yaml_option": ["complete_fanzine_checks"]
+    },
+    "Rhythm":{
+        "yaml_option": ["include_rhythm_attack"]
+    },
+    "RhythmScore":{
+        "yaml_option": ["include_rhythm_attack_score"]
+    },
+    "RhythmNotes":{
+        "yaml_option": ["include_rhythm_attack_percent"]
     }
 }
