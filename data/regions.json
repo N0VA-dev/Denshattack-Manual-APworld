@@ -4,7 +4,10 @@
     "starting": true,
     "connects_to": [
       "Kyushu Post-RailGrind",
-      "RhythmSISN"
+      "RhythmSISN",
+      "RhythmITM",
+      "RhythmHB",
+      "RhythmFO"
     ],
     "requires": ""
   },
@@ -145,5 +148,17 @@
   "RhythmSISN":{
     "connects_to": [],
     "requires": "|Ice Slide| AND |RailGrind| AND |Rhythm Unlock - Sunshine In Seto Naikai|"
+  },
+  "RhythmITM":{
+    "connects_to": [],
+    "requires": "|Rhythm Unlock - I'm The Music| AND |RailGrind| AND |Monorail| AND |Ice Slide|"
+  },
+  "RhythmHB":{
+    "connects_to": [],
+    "requires": "|Rhythm Unlock - HEARTBREAKER| AND |Tunnel Slide| AND |Ice Slide|"
+  },
+  "RhythmFO":{
+    "connects_to": [],
+    "requires": "|Rhythm Unlock - Fashion Overdrive| AND |"
   }
 }

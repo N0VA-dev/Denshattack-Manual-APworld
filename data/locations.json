@@ -10067,6 +10067,84 @@
         "RhythmNotes"
       ],
       "requires":"|Doubledrift|"
+    },
+    {
+      "name": "I'm The Music - Survived",
+      "region": "RhythmITM",
+      "category":[
+        "Rhythm"
+      ],
+      "requires":""
+    },
+    {
+      "name": "I'm The Music - Score",
+      "region": "RhythmITM",
+      "category":[
+        "Rhythm",
+        "RhythmScore"
+      ],
+      "requires":"|Doubledrift| AND |Progressive Trick:3|"
+    },
+    {
+      "name": "I'm The Music - Notes Hit",
+      "region": "RhythmITM",
+      "category":[
+        "Rhythm",
+        "RhythmNotes"
+      ],
+      "requires":"|Doubledrift|"
+    },
+    {
+      "name": "HEARTBREAKER - Survived",
+      "region": "RhythmHB",
+      "category":[
+        "Rhythm"
+      ],
+      "requires":""
+    },
+    {
+      "name": "HEARTBREAKER - Score",
+      "region": "RhythmHB",
+      "category":[
+        "Rhythm",
+        "RhythmScore"
+      ],
+      "requires":"|Doubledrift| AND |Progressive Trick:3|"
+    },
+    {
+      "name": "HEARTBREAKER - Notes Hit",
+      "region": "RhythmHB",
+      "category":[
+        "Rhythm",
+        "RhythmNotes"
+      ],
+      "requires":"|Doubledrift|"
+    },
+    {
+      "name": "Fashion Overdrive - Survived",
+      "region": "RhythmFO",
+      "category":[
+        "Rhythm"
+      ],
+      "requires":""
+    },
+    {
+      "name": "Fashion Overdrive - Score",
+      "region": "RhythmFO",
+      "category":[
+        "Rhythm",
+        "RhythmScore"
+      ],
+      "requires":"|Doubledrift| AND |Progressive Trick:3|"
+    },
+    {
+      "name": "Fashion Overdrive - Notes Hit",
+      "region": "RhythmFO",
+      "category":[
+        "Rhythm",
+        "RhythmNotes"
+      ],
+      "requires":"|Doubledrift|"
     }
   ]
 }
